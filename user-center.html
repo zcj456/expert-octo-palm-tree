@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户中心 - 祈洺咨询</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航菜单 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">祈洺咨询</a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="courses.html"><i class="fas fa-book"></i> 课程中心</a></li>
+                <li><a href="articles.html"><i class="fas fa-newspaper"></i> 文章干货</a></li>
+                <li><a href="consultation.html"><i class="fas fa-comments"></i> 咨询服务</a></li>
+                <li><a href="user-center.html" class="active"><i class="fas fa-user"></i> 用户中心</a></li>
+                <li><a href="login.html" id="loginLink"><i class="fas fa-sign-in-alt"></i> 登录</a></li>
+                <li><a href="../admin/" id="adminLink" style="display:none;"><i class="fas fa-cog"></i> 管理后台</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 用户中心内容 -->
+    <main class="container">
+        <!-- 用户信息 -->
+        <div class="user-profile" id="userProfile">
+            <!-- 动态加载用户信息 -->
+        </div>
+
+        <!-- 用户中心导航 -->
+        <div class="user-center-nav">
+            <button class="nav-btn active" data-tab="purchased">我的已购课程</button>
+            <button class="nav-btn" data-tab="orders">我的订单</button>
+            <button class="nav-btn" data-tab="learning">学习记录</button>
+            <button class="nav-btn" data-tab="profile">个人资料</button>
+        </div>
+
+        <!-- 已购课程 -->
+        <div class="tab-content active" id="purchasedTab">
+            <h2>我的已购课程</h2>
+            <div class="course-grid" id="purchasedCourses">
+                <!-- 动态加载已购课程 -->
+            </div>
+        </div>
+
+        <!-- 我的订单 -->
+        <div class="tab-content" id="ordersTab">
+            <h2>我的订单</h2>
+            <div class="table-container">
+                <table id="ordersTable">
+                    <thead>
+                        <tr>
+                            <th>订单号</th>
+                            <th>课程名称</th>
+                            <th>金额</th>
+                            <th>状态</th>
+                            <th>下单时间</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- 动态加载订单 -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- 学习记录 -->
+        <div class="tab-content" id="learningTab">
+            <h2>学习记录</h2>
+            <div class="learning-stats">
+                <div class="stat-card">
+                    <i class="fas fa-play-circle"></i>
+                    <h3>学习总时长</h3>
+                    <p id="totalLearningTime">0 小时</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-book"></i>
+                    <h3>已学课程</h3>
+                    <p id="completedCourses">0 门</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>学习进度</h3>
+                    <p id="averageProgress">0%</p>
+                </div>
+            </div>
+            
+            <h3>最近学习</h3>
+            <div class="recent-learning" id="recentLearning">
+                <!-- 动态加载最近学习记录 -->
+            </div>
+        </div>
+
+        <!-- 个人资料 -->
+        <div class="tab-content" id="profileTab">
+            <div class="form-container">
+                <h2>个人资料</h2>
+                <form id="profileForm">
+                    <div class="form-group">
+                        <label for="fullName">姓名</label>
+                        <input type="text" id="fullName" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">邮箱</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">手机号</label>
+                        <input type="tel" id="phone" class="form-control">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bio">个人简介</label>
+                        <textarea id="bio" class="form-control" rows="3"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">保存修改</button>
+                </form>
+                
+                <div class="form-section">
+                    <h3>安全设置</h3>
+                    <button class="btn btn-secondary" onclick="UserCenter.showChangePassword()">修改密码</button>
+                    <button class="btn btn-warning" onclick="UserCenter.showLogoutAll()">退出所有设备</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 祈洺咨询. 保留所有权利.</p>
+            <div class="footer-links">
+                <a href="about.html">关于我们</a>
+                <a href="privacy.html">隐私政策</a>
+                <a href="terms.html">用户协议</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/utils.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/user-center.js"></script>
+</body>
+</html>

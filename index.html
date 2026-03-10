@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>祈洺咨询 - 专业心理咨询平台</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航菜单 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">祈洺咨询</a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="courses.html"><i class="fas fa-book"></i> 课程中心</a></li>
+                <li><a href="articles.html"><i class="fas fa-newspaper"></i> 文章干货</a></li>
+                <li><a href="consultation.html"><i class="fas fa-comments"></i> 咨询服务</a></li>
+                <li><a href="user-center.html" id="userCenterLink"><i class="fas fa-user"></i> 用户中心</a></li>
+                <li><a href="login.html" id="loginLink"><i class="fas fa-sign-in-alt"></i> 登录</a></li>
+                <li><a href="admin/" id="adminLink" style="display:none;"><i class="fas fa-cog"></i> 管理后台</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 首页内容 -->
+    <main class="container">
+        <section class="hero">
+            <h1>专业的心理咨询与成长课程</h1>
+            <p>一对一心理咨询、系统心理学课程、专业成长指导</p>
+            <div class="hero-buttons">
+                <a href="courses.html" class="btn btn-primary">立即开始学习</a>
+                <a href="consultation.html" class="btn btn-secondary">预约咨询</a>
+            </div>
+        </section>
+
+        <!-- 推荐课程 -->
+        <section class="featured-courses">
+            <h2>精选课程</h2>
+            <div class="course-grid" id="featuredCourses">
+                <!-- 动态加载课程 -->
+            </div>
+        </section>
+
+        <!-- 系统状态 -->
+        <section class="system-status">
+            <h2>平台状态</h2>
+            <div class="status-grid">
+                <div class="status-item">
+                    <i class="fas fa-users"></i>
+                    <h3>注册用户</h3>
+                    <p id="userCount">0</p>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-book"></i>
+                    <h3>在线课程</h3>
+                    <p id="courseCount">0</p>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>学习用户</h3>
+                    <p id="learningCount">0</p>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-check-circle"></i>
+                    <h3>已完成订单</h3>
+                    <p id="orderCount">0</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 祈洺咨询. 保留所有权利.</p>
+            <div class="footer-links">
+                <a href="about.html">关于我们</a>
+                <a href="privacy.html">隐私政策</a>
+                <a href="terms.html">用户协议</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/courses.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

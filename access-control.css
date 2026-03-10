@@ -1,0 +1,198 @@
+/* 权限控制样式 */
+.access-control {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.access-icon {
+    font-size: 4rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.access-title {
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+    margin-bottom: 1rem;
+}
+
+.access-message {
+    color: #666;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.access-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.purchase-prompt {
+    background: linear-gradient(135deg, #fff8e1, #ffecb3);
+    border-left: 4px solid var(--warning-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin: 2rem 0;
+}
+
+.purchase-prompt h3 {
+    color: var(--warning-color);
+    margin-bottom: 0.5rem;
+}
+
+.preview-content {
+    background: #f9f9f9;
+    border-radius: 5px;
+    padding: 1rem;
+    margin: 1rem 0;
+    border-left: 3px solid var(--info-color);
+}
+
+.preview-content h4 {
+    color: var(--info-color);
+    margin-bottom: 0.5rem;
+}
+
+.preview-limit {
+    background: #fff3cd;
+    color: #856404;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.trial-section {
+    background: #e8f5e9;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.trial-section h3 {
+    color: var(--success-color);
+    margin-bottom: 1rem;
+}
+
+.trial-content {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 5px;
+    margin: 1rem 0;
+}
+
+.trial-limitations {
+    background: #fff3cd;
+    padding: 1rem;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.trial-limitations ul {
+    text-align: left;
+    display: inline-block;
+}
+
+/* 状态徽章 */
+.status-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.status-badge.success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.status-badge.warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.status-badge.danger {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.status-badge.info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+.status-badge.secondary {
+    background-color: #f8f9fa;
+    color: #383d41;
+}
+
+/* 权限状态指示器 */
+.permission-status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.permission-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.permission-dot.granted {
+    background-color: var(--success-color);
+}
+
+.permission-dot.denied {
+    background-color: var(--danger-color);
+}
+
+.permission-dot.partial {
+    background-color: var(--warning-color);
+}
+
+/* 解锁动画 */
+@keyframes unlockAnimation {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.unlock-animation {
+    animation: unlockAnimation 1s ease-in-out;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+    .access-control {
+        padding: 1.5rem;
+    }
+    
+    .access-icon {
+        font-size: 3rem;
+    }
+    
+    .access-title {
+        font-size: 1.3rem;
+    }
+    
+    .access-actions {
+        flex-direction: column;
+    }
+    
+    .access-actions .btn {
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}

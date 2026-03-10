@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程中心 - 祈洺咨询</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航菜单 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">祈洺咨询</a>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> 首页</a></li>
+                <li><a href="courses.html" class="active"><i class="fas fa-book"></i> 课程中心</a></li>
+                <li><a href="articles.html"><i class="fas fa-newspaper"></i> 文章干货</a></li>
+                <li><a href="consultation.html"><i class="fas fa-comments"></i> 咨询服务</a></li>
+                <li><a href="user-center.html" id="userCenterLink"><i class="fas fa-user"></i> 用户中心</a></li>
+                <li><a href="login.html" id="loginLink"><i class="fas fa-sign-in-alt"></i> 登录</a></li>
+                <li><a href="../admin/" id="adminLink" style="display:none;"><i class="fas fa-cog"></i> 管理后台</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 课程中心内容 -->
+    <main class="container">
+        <h1>课程中心</h1>
+        <p class="subtitle">选择适合您的心理学课程，开启自我成长之旅</p>
+        
+        <!-- 课程筛选 -->
+        <div class="course-filter">
+            <div class="filter-buttons">
+                <button class="btn btn-secondary filter-btn active" data-filter="all">全部课程</button>
+                <button class="btn btn-secondary filter-btn" data-filter="anxiety">焦虑管理</button>
+                <button class="btn btn-secondary filter-btn" data-filter="stress">压力应对</button>
+                <button class="btn btn-secondary filter-btn" data-filter="relationship">亲密关系</button>
+            </div>
+        </div>
+
+        <!-- 课程列表 -->
+        <div class="course-grid" id="courseList">
+            <!-- 动态加载课程 -->
+        </div>
+
+        <!-- 课程详情弹窗 -->
+        <div class="modal" id="courseModal" style="display:none;">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="courseDetail">
+                    <!-- 动态加载课程详情 -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 确认订单弹窗 -->
+        <div class="modal" id="orderModal" style="display:none;">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="orderDetail">
+                    <!-- 动态加载订单信息 -->
+                </div>
+            </div>
+        </div>
+
+        <!-- 模拟支付弹窗 -->
+        <div class="modal" id="paymentModal" style="display:none;">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="paymentDetail">
+                    <!-- 动态加载支付信息 -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 祈洺咨询. 保留所有权利.</p>
+            <div class="footer-links">
+                <a href="about.html">关于我们</a>
+                <a href="privacy.html">隐私政策</a>
+                <a href="terms.html">用户协议</a>
+                <a href="contact.html">联系我们</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/utils.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/courses.js"></script>
+</body>
+</html>
